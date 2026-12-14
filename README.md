@@ -31,38 +31,6 @@ This project aims to use Machine Learning to support faster and more effective I
 - Statsmodels
 - Joblib
 
-## Project Structure
-
-```text
-ITSM-Machine-Learning-PR0012/
-│
-├── ITSM_PR0012_Corrected.py
-├── requirements.txt
-├── README.md
-├── outputs/
-└── models/
-```
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/ITSM-Machine-Learning-PR0012.git
-```
-
-Move into the project folder:
-
-```bash
-cd ITSM-Machine-Learning-PR0012
-```
-
-Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
 ## Database Configuration
 
 The project supports MySQL and CSV data sources.
